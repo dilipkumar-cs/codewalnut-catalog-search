@@ -1,0 +1,13 @@
+.page {
+  max-width: 960px;
+}
+
+/* Keeps the layout from jumping when the loading spinner appears. */
+.resultsHeader {
+  min-height: 2rem;
+}
+
+/* The heading receives focus programmatically after paging; it is not interactive, so no ring. */
+.resultsHeading:focus {
+  outline: none;
+}
