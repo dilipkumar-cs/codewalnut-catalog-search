@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: catalog-search
+  mongodb:
+    uri: ${MONGODB_URI:mongodb://localhost:27017/codewalnut_catalog}
+  data:
+    mongodb:
+      # Indexes are created explicitly by MongoIndexConfig.
+      auto-index-creation: false
+
+server:
+  port: ${PORT:8080}
+  error:
+    include-stacktrace: never
+    include-message: never
+
+catalog:
+  seed:
+    # Seed an empty products collection with the spec's 50,007 documents on startup.
+    enabled: ${CATALOG_SEED_ENABLED:true}
